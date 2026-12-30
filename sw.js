@@ -1,6 +1,6 @@
 /* ㄆㄆ大王 — 離線快取
    改過 index.html 之後，把下面的版本號 +1，重新整理就會拿到新版。 */
-const VERSION = "v16";
+const VERSION = "v17";
 const PHOTOS = "pp-photos-1";   // 行程照片另外存，換版本也不會被清掉
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon.png"];
 
